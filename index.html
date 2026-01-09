@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Scientific Calculator</h1>
+    <div id="header">
+        <div>
+            <input type="text" id="show" placeholder="0" readonly>
+        </div>
+        <div class="format">
+            <button onclick="calcAnswer('sin')">sin</button>
+            <button onclick="calcAnswer('cos')">cos</button>
+            <button onclick="calcAnswer('tan')">tan</button>
+            <button onclick="calcAnswer('log')">log</button>
+            <button onclick="calcAnswer('sqrt')">sqrt</button>
+            <button onclick="calcAnswer('sq')">sq</button>
+            <button onclick="clickBtn(String.fromCharCode(40))">(</button>
+            <button onclick="clickBtn(String.fromCharCode(41))">)</button>
+            <button class="one" onclick="allClear('AC')">AC</button>
+            <button class="one" onclick="delBtn('DEL')">DEL</button>
+            <button class="one" onclick="clickBtn('%')">%</button>
+            <button class="one" onclick="clickBtn('/')">/</button>
+            <button onclick="clickBtn('7')">7</button>
+            <button onclick="clickBtn('8')">8</button>
+            <button onclick="clickBtn('9')">9</button>
+            <button class="one" onclick="clickBtn('*')">x</button>
+            <button onclick="clickBtn('4')">4</button>
+            <button onclick="clickBtn('5')">5</button>
+            <button onclick="clickBtn('6')">6</button>
+            <button class="one" onclick="clickBtn('-')">-</button>
+            <button onclick="clickBtn('1')">1</button>
+            <button onclick="clickBtn('2')">2</button>
+            <button onclick="clickBtn('3')">3</button>
+            <button class="one" onclick="clickBtn('+')">+</button>
+            <button onclick="clickBtn('00')">00</button>
+            <button onclick="clickBtn('0')">0</button>
+            <button onclick="clickBtn('.')">.</button>
+            <button class="two" onclick="calcBtn('=')">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
